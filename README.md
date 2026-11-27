@@ -1,9 +1,10 @@
-# **UBER REAL-TIME DATA ENGINEERING PROJECT**
-
-#### **Watch The Full Project On YouTube** - https://youtu.be/5KIbhHo6GJA?si=ktBADBZbM3IqRJ2s
+# **Mil REAL-TIME DATA ENGINEERING PROJECT**
 
 
-![Project Architecture](https://github.com/anshlambagit/Uber_Data_Engineer_Project/blob/main/architecture.png)
 
 
+
+
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/1cb45b27-22ef-467f-997c-df47b7fdaa53" />
 
