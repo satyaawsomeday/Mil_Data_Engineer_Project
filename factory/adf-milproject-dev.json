@@ -1,0 +1,25 @@
+{
+	"name": "adf-milproject-dev",
+	"properties": {
+		"globalConfigurations": {
+			"mountedConfiguration": [
+				{
+					"workspaceId": "15d8a7e3-60cd-4593-85ee-9a383b842876",
+					"artifactId": "10e0cfe5-4c0a-4fd5-9c67-38f529d8534c",
+					"type": "auto-provision"
+				}
+			]
+		},
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "c4c213dc-c8f3-43e0-8373-e079b2cdaa02",
+		"tenantId": "5645618d-59cf-4b2d-ab69-46cc50a9fddc"
+	}
+}
